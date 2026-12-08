@@ -605,6 +605,9 @@ footer { background: #140e0b !important; border-top: 1px solid var(--border-new)
     box-shadow: 0 0 0 8px rgba(216,180,138,.05), 0 25px 70px rgba(0,0,0,.45) !important;
 }
      a[href*="instagram.com"] { display: none !important; }   
+   @media (min-width: 1024px) {
+    .experience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
     </style>
 </head>
 <body class="bg-dark text-slate-200">
@@ -729,78 +732,96 @@ I'm a data analyst who thinks like a business owner. Having worked hands-on in b
 
                 <div class="experience-grid">
 
-                    <!-- Experience 1 -->
-                    <article class="experience-card">
-                        <div class="experience-icon">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <div class="experience-content">
-                            <span class="experience-number">01</span>
-                            <h4>Data Analyst Intern</h4>
-                            <p class="experience-meta">
-                                <i class="fas fa-building"></i>
-                                Tech Studio Academy
-                                <span>•</span>
-                                2025 - 2026
-                            </p>
-                            <ul>
-                                <li>Cleaned and transformed datasets using Excel, SQL, and Power Query.</li>
-                                <li>Built interactive dashboards in Power BI.</li>
-                                <li>Wrote SQL queries to extract and analyze business data.</li>
-                                <li>Performed data validation and quality checks.</li>
-                                <li>Presented findings to stakeholders through reports and visualizations.</li>
-                            </ul>
-                        </div>
-                    </article>
+                    <!-- Job 1 -->
+<article class="experience-card">
+    <div class="experience-icon">
+        <i class="fas fa-file-invoice-dollar"></i>
+    </div>
+    <div class="experience-content">
+        <span class="experience-number">01</span>
+        <h4>Data Analyst / Reconciliation Analyst</h4>
+        <p class="experience-meta">
+            <i class="fas fa-building"></i>
+            Spectrum Innovation Technology Company
+            <span>•</span>
+            Jul 2026 - Nov 2026
+        </p>
+        <ul>
+            <li>Reconciled high-volume end-of-day transaction records against bank statements and Kilimax ERP postings to keep financial data accurate and complete.</li>
+            <li>Investigated and resolved discrepancies and unmatched records, and tracked reconciliation status to support timely daily reporting.</li>
+            <li>Used Excel and ERP data to validate transactions while maintaining a high standard of accuracy and data integrity.</li>
+        </ul>
+    </div>
+</article>
 
+<!-- Job 2 -->
+<article class="experience-card">
+    <div class="experience-icon">
+        <i class="fas fa-database"></i>
+    </div>
+    <div class="experience-content">
+        <span class="experience-number">02</span>
+        <h4>Data Analyst Intern (SQL Team Project)</h4>
+        <p class="experience-meta">
+            <i class="fas fa-building"></i>
+            Tech Studio Academy
+            <span>•</span>
+            Apr 2026 - Jun 2026
+        </p>
+        <ul>
+            <li>Worked in a team on a MySQL investigation into insider risk, data access and phishing response for a simulated logistics company.</li>
+            <li>Imported and worked with five related tables: employees, systems, access logs, email security events and incidents.</li>
+            <li>Wrote advanced SQL queries to analyze access activity and security incidents.</li>
+            <li>Contributed to the findings report and presentation.</li>
+        </ul>
+    </div>
+</article>
 
+<!-- Job 3 -->
+<article class="experience-card">
+    <div class="experience-icon">
+        <i class="fas fa-chart-line"></i>
+    </div>
+    <div class="experience-content">
+        <span class="experience-number">03</span>
+        <h4>Data Analyst (Business Analytics)</h4>
+        <p class="experience-meta">
+            <i class="fas fa-building"></i>
+            SipnCrunch Cafe
+            <span>•</span>
+            Jan 2024 - Apr 2026
+        </p>
+        <ul>
+            <li><strong>Seasonal product strategy:</strong> analyzed 12 months of sales data to compare rainy-season and hot-season demand, and found that food sells best in the rainy season while drinks sell best in the hot season. Used this to recommend when each product should be pushed or scaled back, to protect profit.</li>
+            <li><strong>Customer insight:</strong> studied customer purchasing patterns to understand what customers wanted, which informed the decision to develop more customer-friendly products.</li>
+            <li><strong>Business tracker built from scratch:</strong> joined at the early stage of the business and built an Excel sales and profit tracker that monitors daily whether the business is making a profit, giving the owner a clear, consistent view of performance and where to act.</li>
+            <li><strong>Product performance:</strong> monitored revenue trends across products to identify the best-selling and most profitable items, and reported key metrics, trends and growth opportunities.</li>
+            <li><strong>Decision support:</strong> presented insights that informed pricing, marketing, inventory planning and day-to-day operations.</li>
+            <li><strong>Data accuracy:</strong> collected and cleaned daily sales data and reconciled daily transactions against payments received.</li>
+        </ul>
+    </div>
+</article>
 
-                    <!-- Experience 2 
-                    <article class="experience-card">
-                        <div class="experience-icon">
-                            <i class="fas fa-plane-departure"></i>
-                        </div>
-                        <div class="experience-content">
-                            <span class="experience-number">02</span>
-                            <h4>Data Analytics Project</h4>
-                            <p class="experience-meta">
-                                <i class="fas fa-building"></i>
-                                SkyConnect Group of Airlines
-                                <span>•</span>
-                                2026
-                            </p>
-                            <ul>
-                                <li>Conducted data analysis on airline operations to identify trends and inefficiencies.</li>
-                                <li>Developed predictive models to forecast passenger demand and optimize flight schedules.</li>
-                                <li>Created visual dashboards to present insights to management for strategic decision-making.</li>
-                            </ul>
-                        </div>
-                    </article>
-                        -->
-
-
-                    <!-- Experience 3 -->
-                    <article class="experience-card">
-                        <div class="experience-icon">
-                            <i class="fas fa-database"></i>
-                        </div>
-                        <div class="experience-content">
-                            <span class="experience-number">03</span>
-                            <h4>SQL Database Projects | Power BI Dashboard Developer</h4>
-                            <p class="experience-meta">
-                                <i class="fas fa-building"></i>
-                                Tech Studio Academy
-                                <span>•</span>
-                                2025 - Present
-                            </p>
-                            <ul>
-                                <li>Designed relational databases.</li>
-                                <li>Created complex SQL queries to retrieve and manipulate data.</li>
-                                <li>Built executive dashboards.</li>
-                                <li>Created interactive reports.</li>
-                            </ul>
-                        </div>
-                    </article>
+<!-- Job 4 -->
+<article class="experience-card">
+    <div class="experience-icon">
+        <i class="fas fa-handshake"></i>
+    </div>
+    <div class="experience-content">
+        <span class="experience-number">04</span>
+        <h4>Business Strategy Support (Volunteer)</h4>
+        <p class="experience-meta">
+            <i class="fas fa-building"></i>
+            Small Businesses
+            <span>•</span>
+            Ongoing
+        </p>
+        <ul>
+            <li>Support small business owners with tracking, data-driven decision making and business strategy to help them grow.</li>
+            <li>Set up simple tracking systems that show owners what is selling, what is profitable and where to focus.</li>
+        </ul>
+    </div>
+</article>
 
                 </div>
             </div>
